@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -m 20 \"https://text.pollinations.ai/models\")",
+      "Bash(curl -s -m 20 \"https://text.pollinations.ai/openai\" -X POST -H \"Content-Type: application/json\" -d '{\"messages\":[{\"role\":\"user\",\"content\":\"Reply with strict JSON only: {\\\\\"ok\\\\\": true}\"}]}')",
+      "Bash(curl -s -m 20 \"https://text.pollinations.ai/openai\" -X POST -H \"Content-Type: application/json\" -d '{\"model\":\"gemini\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with strict JSON only: {\\\\\"ok\\\\\": true}\"}]}')",
+      "Bash(curl -s -m 25 \"https://text.pollinations.ai/models\" -o /tmp/models.json)",
+      "Read(//tmp/**)",
+      "Bash(python3 -c ' *)",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}
